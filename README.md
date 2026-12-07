@@ -1,10 +1,11 @@
-# 🍺 Tremoço
+# 🍺 Tremosso
 
-> *"Gere a taverna dos teus sonhos, o Tremoço."*
+> *"Gere a taverna dos teus sonhos, o Tremosso."*
 
-**Tremoço** é um jogo **RogueLite / Simulador de Gestão Casual** em 3D (*Low Poly*) para PC, desenvolvido no âmbito da Licenciatura em Engenharia em Desenvolvimento de Jogos Digitais na **UPCA** (Universidade Politécnica do Cávado e do Ave).
+**Tremosso** é um jogo **RogueLite / Simulador de Gestão Casual** em 3D (*Low Poly*) para PC, desenvolvido no âmbito da Licenciatura em Engenharia em Desenvolvimento de Jogos Digitais na **UPCA** (Universidade Politécnica do Cávado e do Ave).
 
 Veja com os seus olhos: https://www.youtube.com/watch?v=C4G-fgfN5K8
+
 ---
 
 ## 📖 Sobre o Jogo
